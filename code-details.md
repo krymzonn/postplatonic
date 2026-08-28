@@ -8,4 +8,5 @@ Conceptual scaffolding and architecture lie above.
 Discussion of PRs and variants attempted slumbers below.
 The code is and evolves together with the entire system.
 
-
+When code appears, it must agree with the poem of titles
+or force the titles to change.

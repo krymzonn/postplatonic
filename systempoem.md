@@ -1,11 +1,8 @@
 ## System Poem
+## Postplatonic Coder
 ## Chapters Unfold
-## Code Details
 ## Terse Words
-### Naming things
-### Planar futurism
-### Carousel head
-### Postplatonic coder
-## Composing Software
+### Naming Things
+## Code Details
 ## Multidirectional Reconciliation
-
+## Composing Software

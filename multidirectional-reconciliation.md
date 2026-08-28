@@ -14,4 +14,5 @@ from spec. The stronger the intelligence grows, the better the
 gaps are filled. Practice of implementation informs and adjusts
 the framework of the top level.
 
-
+Inconsistency should be detectable, not papered over.
+The work is keeping the levels honest, not generating one from another.

@@ -15,4 +15,8 @@ Discussion of code changes is a further zoom level. Doesn't need to be read
 as frequently as the code itself, but should be retrievable when a deeper
 understanding is desired.
 
+Commit messages are a zoom level.
+For some information, that is the optimal home.
 
+This repository is the medium being practiced, not only described.
+A forge can wait.

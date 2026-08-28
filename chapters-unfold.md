@@ -10,3 +10,7 @@ Header levels are just negative list indentation levels.
 Ancestor document contains further negative indentation levels.
 In file-representation just one possible basis of many.
 
+Unfolding is not only growth.
+Prune. Less is more: more maintainable, more focused.
+The working tree is the current framework.
+History remains retrievable.
